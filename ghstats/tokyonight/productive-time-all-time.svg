@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="'Segoe UI', Ubuntu, Sans-Serif">
+  <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#1a1b27" stroke="#1a1b27" stroke-opacity="1.00"/>
+  <text x="20" y="30" font-size="15" font-weight="600" fill="#70a5fd">Commits by Hour (all time, UTC+0)</text>
+  <line x1="35" y1="45" x2="35" y2="155" stroke="#bf91f3"/>
+  <line x1="31" y1="155" x2="35" y2="155" stroke="#bf91f3"/>
+  <text x="29" y="158" font-size="10" fill="#bf91f3" text-anchor="end">0</text>
+  <line x1="31" y1="133" x2="35" y2="133" stroke="#bf91f3"/>
+  <text x="29" y="136" font-size="10" fill="#bf91f3" text-anchor="end">50</text>
+  <line x1="31" y1="111" x2="35" y2="111" stroke="#bf91f3"/>
+  <text x="29" y="114" font-size="10" fill="#bf91f3" text-anchor="end">100</text>
+  <line x1="31" y1="89" x2="35" y2="89" stroke="#bf91f3"/>
+  <text x="29" y="92" font-size="10" fill="#bf91f3" text-anchor="end">150</text>
+  <line x1="31" y1="67" x2="35" y2="67" stroke="#bf91f3"/>
+  <text x="29" y="70" font-size="10" fill="#bf91f3" text-anchor="end">200</text>
+  <line x1="31" y1="45" x2="35" y2="45" stroke="#bf91f3"/>
+  <text x="29" y="48" font-size="10" fill="#bf91f3" text-anchor="end">250</text>
+  <line x1="35" y1="155" x2="325" y2="155" stroke="#bf91f3"/>
+  <line x1="40" y1="155" x2="40" y2="159" stroke="#bf91f3"/>
+  <text x="40" y="171" font-size="10" fill="#bf91f3" text-anchor="middle">0</text>
+  <line x1="113" y1="155" x2="113" y2="159" stroke="#bf91f3"/>
+  <text x="113" y="171" font-size="10" fill="#bf91f3" text-anchor="middle">6</text>
+  <line x1="186" y1="155" x2="186" y2="159" stroke="#bf91f3"/>
+  <text x="186" y="171" font-size="10" fill="#bf91f3" text-anchor="middle">12</text>
+  <line x1="258" y1="155" x2="258" y2="159" stroke="#bf91f3"/>
+  <text x="258" y="171" font-size="10" fill="#bf91f3" text-anchor="middle">18</text>
+  <line x1="319" y1="155" x2="319" y2="159" stroke="#bf91f3"/>
+  <text x="319" y="171" font-size="10" fill="#bf91f3" text-anchor="middle">23</text>
+  <rect x="35.00" y="82.84" width="11.12" height="72.16" rx="2" fill="#bf91f3"><title>00:00 — 164 commits</title></rect>
+  <rect x="47.12" y="85.48" width="11.12" height="69.52" rx="2" fill="#bf91f3"><title>01:00 — 158 commits</title></rect>
+  <rect x="59.25" y="81.08" width="11.12" height="73.92" rx="2" fill="#bf91f3"><title>02:00 — 168 commits</title></rect>
+  <rect x="71.38" y="103.96" width="11.12" height="51.04" rx="2" fill="#bf91f3"><title>03:00 — 116 commits</title></rect>
+  <rect x="83.50" y="100.44" width="11.12" height="54.56" rx="2" fill="#bf91f3"><title>04:00 — 124 commits</title></rect>
+  <rect x="95.62" y="102.20" width="11.12" height="52.80" rx="2" fill="#bf91f3"><title>05:00 — 120 commits</title></rect>
+  <rect x="107.75" y="115.84" width="11.12" height="39.16" rx="2" fill="#bf91f3"><title>06:00 — 89 commits</title></rect>
+  <rect x="119.88" y="107.04" width="11.12" height="47.96" rx="2" fill="#bf91f3"><title>07:00 — 109 commits</title></rect>
+  <rect x="132.00" y="82.40" width="11.12" height="72.60" rx="2" fill="#bf91f3"><title>08:00 — 165 commits</title></rect>
+  <rect x="144.12" y="103.08" width="11.12" height="51.92" rx="2" fill="#bf91f3"><title>09:00 — 118 commits</title></rect>
+  <rect x="156.25" y="101.76" width="11.12" height="53.24" rx="2" fill="#bf91f3"><title>10:00 — 121 commits</title></rect>
+  <rect x="168.38" y="64.36" width="11.12" height="90.64" rx="2" fill="#bf91f3"><title>11:00 — 206 commits</title></rect>
+  <rect x="180.50" y="106.16" width="11.12" height="48.84" rx="2" fill="#bf91f3"><title>12:00 — 111 commits</title></rect>
+  <rect x="192.62" y="108.36" width="11.12" height="46.64" rx="2" fill="#bf91f3"><title>13:00 — 106 commits</title></rect>
+  <rect x="204.75" y="97.36" width="11.12" height="57.64" rx="2" fill="#bf91f3"><title>14:00 — 131 commits</title></rect>
+  <rect x="216.88" y="99.56" width="11.12" height="55.44" rx="2" fill="#bf91f3"><title>15:00 — 126 commits</title></rect>
+  <rect x="229.00" y="96.48" width="11.12" height="58.52" rx="2" fill="#bf91f3"><title>16:00 — 133 commits</title></rect>
+  <rect x="241.12" y="105.72" width="11.12" height="49.28" rx="2" fill="#bf91f3"><title>17:00 — 112 commits</title></rect>
+  <rect x="253.25" y="109.68" width="11.12" height="45.32" rx="2" fill="#bf91f3"><title>18:00 — 103 commits</title></rect>
+  <rect x="265.38" y="86.36" width="11.12" height="68.64" rx="2" fill="#bf91f3"><title>19:00 — 156 commits</title></rect>
+  <rect x="277.50" y="86.80" width="11.12" height="68.20" rx="2" fill="#bf91f3"><title>20:00 — 155 commits</title></rect>
+  <rect x="289.62" y="75.80" width="11.12" height="79.20" rx="2" fill="#bf91f3"><title>21:00 — 180 commits</title></rect>
+  <rect x="301.75" y="67.88" width="11.12" height="87.12" rx="2" fill="#bf91f3"><title>22:00 — 198 commits</title></rect>
+  <rect x="313.88" y="74.92" width="11.12" height="80.08" rx="2" fill="#bf91f3"><title>23:00 — 182 commits</title></rect>
+  <text x="180" y="189" font-size="11" fill="#bf91f3" text-anchor="middle">hour of day</text>
+</svg>
