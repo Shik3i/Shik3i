@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="'Segoe UI', Ubuntu, Sans-Serif">
+  <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#282a36" stroke="#282a36" stroke-opacity="1.00"/>
+  <text x="20" y="30" font-size="15" font-weight="600" fill="#ff79c6">Most Commit Language (last year)</text>
+  <rect x="20" y="47" width="10" height="10" fill="#3178c6" stroke="#282a36" stroke-width="1"/>
+  <text x="36" y="55" font-size="11" fill="#ffb86c">TypeScript 30.88%</text>
+  <rect x="20" y="67" width="10" height="10" fill="#f1e05a" stroke="#282a36" stroke-width="1"/>
+  <text x="36" y="75" font-size="11" fill="#ffb86c">JavaScript 21.48%</text>
+  <rect x="20" y="87" width="10" height="10" fill="#ff3e00" stroke="#282a36" stroke-width="1"/>
+  <text x="36" y="95" font-size="11" fill="#ffb86c">Svelte 11.89%</text>
+  <rect x="20" y="107" width="10" height="10" fill="#00ADD8" stroke="#282a36" stroke-width="1"/>
+  <text x="36" y="115" font-size="11" fill="#ffb86c">Go 9.30%</text>
+  <rect x="20" y="127" width="10" height="10" fill="#A97BFF" stroke="#282a36" stroke-width="1"/>
+  <text x="36" y="135" font-size="11" fill="#ffb86c">Kotlin 6.02%</text>
+  <rect x="20" y="147" width="10" height="10" fill="#e34c26" stroke="#282a36" stroke-width="1"/>
+  <text x="36" y="155" font-size="11" fill="#ffb86c">HTML 5.66%</text>
+  <rect x="20" y="167" width="10" height="10" fill="#bd93f9" stroke="#282a36" stroke-width="1"/>
+  <text x="36" y="175" font-size="11" fill="#ffb86c">Other 14.78%</text>
+  <path d="M250.00,55.00 A55.00,55.00 0 0 1 301.29,129.85 L277.98,120.83 A30.00,30.00 0 0 0 250.00,80.00 Z" fill="#3178c6" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M301.29,129.85 A55.00,55.00 0 0 1 241.90,164.40 L245.58,139.67 A30.00,30.00 0 0 0 277.98,120.83 Z" fill="#f1e05a" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M241.90,164.40 A55.00,55.00 0 0 1 207.08,144.40 L226.59,128.76 A30.00,30.00 0 0 0 245.58,139.67 Z" fill="#ff3e00" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M207.08,144.40 A55.00,55.00 0 0 1 195.23,115.02 L220.13,112.74 A30.00,30.00 0 0 0 226.59,128.76 Z" fill="#00ADD8" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M195.23,115.02 A55.00,55.00 0 0 1 197.25,94.44 L221.23,101.51 A30.00,30.00 0 0 0 220.13,112.74 Z" fill="#A97BFF" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M197.25,94.44 A55.00,55.00 0 0 1 205.96,77.05 L225.98,92.03 A30.00,30.00 0 0 0 221.23,101.51 Z" fill="#e34c26" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M205.96,77.05 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 225.98,92.03 Z" fill="#bd93f9" stroke="#282a36" stroke-width="1.5"/>
+</svg>
